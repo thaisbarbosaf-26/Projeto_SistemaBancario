@@ -3,7 +3,7 @@ from datetime import datetime
 
 import matplotlib.pyplot as plt
 import numpy as np
-import pandas as pd  #Biblioteca p/ análise e visualizaão de dados, integra bibliotecas de visualização, entre outros.
+import pandas as pd  #Biblioteca p/ análise e visualização de dados, integra bibliotecas de visualização, entre outros.
 
 saldo = 100
 extrato = []
